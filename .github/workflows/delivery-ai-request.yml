@@ -1,0 +1,24 @@
+# DO NOT EDIT
+# This file is managed globally at https://github.com/Jahia/.github
+name: Delivery - AI Request
+
+# The two on-demand AI triggers: an @jahia-ai mention, an AI review request. Everything else
+# lives in the reusable workflow: its gate job maps the event to a trigger and drops any
+# event that is neither, so a plain comment costs one skipped job.
+on:
+  issue_comment:
+    types: [created]
+  pull_request:
+    types: [review_requested]
+
+jobs:
+  WF:
+    # Jahia/.github holds the source of this file and is never a sync target: no AI request runs here.
+    if: github.repository != 'Jahia/.github'
+    uses: Jahia/jahia-modules-action/.github/workflows/reusable-ai-request.yml@v2
+    permissions:
+      id-token: write
+      contents: read
+      issues: write
+      pull-requests: write
+    secrets: inherit
