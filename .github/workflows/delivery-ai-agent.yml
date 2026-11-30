@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       payload:
-        description: "JSON object with the machine parameters of the session: runner, timeout_minutes, model, origin, session_index, remaining_seconds, guard_run_id. Contract: ai-issue-agent/README.md of Jahia/jahia-modules-action."
+        description: "JSON object with the machine parameters of the session: runner, timeout_minutes, model, origin, session_index, guard_run_id. Contract: ai-issue-agent/README.md of Jahia/jahia-modules-action."
         required: true
         type: string
       prompt:
