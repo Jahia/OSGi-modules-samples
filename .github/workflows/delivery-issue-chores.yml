@@ -2,9 +2,14 @@
 # This file is managed globally at https://github.com/Jahia/.github
 name: Delivery - Issue Chores
 
+# The issues trigger stays unfiltered on purpose: the transfer and links chores sweep the
+# issue on every event, which retries a link or a transfer that an earlier run could not
+# make. A new comment extends that sweep; an edited or deleted comment changes nothing an
+# issue chore reads, so those two types are not listened to.
 on:
   issues:
   issue_comment:
+    types: [created]
 
 jobs:
   WF:
