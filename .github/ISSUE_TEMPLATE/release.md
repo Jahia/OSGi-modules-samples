@@ -81,6 +81,6 @@ After Testing
 - [ ] If applicable, corresponding academy pages were published
 - [ ] The module was published on the store
 - [ ] The [modules releases log page](https://edit.jahia.com/jahia/jcontent/academy/en/pages/home/customer-center/jahia/release-notes/modules-releases-log?params=(sub:!f)) on the Academy was updated
-- [ ] A message was published on slack #releases channel
+- [ ] A message was published on slack #releases channel — for a security release, strike this item: the JSA publication task posts the message after the customer communication
 - [ ] The milestone on GitHub was closed
 - [ ] The GitHub Release is not in Draft anymore and does contain the changelog
